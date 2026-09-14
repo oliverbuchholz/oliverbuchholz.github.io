@@ -14,8 +14,8 @@ description: Oliver Buchholz | Writing
 <h4>Articles in peer-reviewed journals</h4>
 
 <ul>
-<li><b>The Curve-Fitting Problem Revisited</b>, accepted for publication in the <i>European Journal for Philosophy of Science</i>.<br>
- <a href= "https://philsci-archive.pitt.edu/id/eprint/30570" target= "_blank">[preprint]</a><br><br>
+<li><b>The Curve-Fitting Problem Revisited</b>, <i>European Journal for Philosophy of Science</i>, 2026.<br>
+ <a href= "https://philsci-archive.pitt.edu/id/eprint/30570" target= "_blank">[preprint]</a> <a href= "https://doi.org/10.1007/s13194-026-00772-7" target= "_blank">[journal]</a><br><br>
 </li>
  
 <li><b>Digital Bioethics: Exploring an Emerging Field</b> (with Georg Starke, Wolf-Tilo Balke, Lasse Benzinger, Manuel Burghardt, Lukas J. Meier, Emilian Mihailov, Eva Seidlmayer, Robert Ranisch, Frank Ursin, Effy Vayena, and Sabine Salloch), <i>Medicine, Healthcare and Philosophy</i>, 2026.<br><a href= "https://doi.org/10.1007/s11019-026-10347-1" target= "_blank">[journal]</a><br><br>
