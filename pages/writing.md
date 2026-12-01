@@ -87,13 +87,10 @@ Reinhardt, K. (eds.): <i>Handbuch Philosophie der Digitalit&auml;t</i>. Heidelbe
 <h4>Work in progress</h4>
 
 <ul>
-<li>A paper about the ethics of using AI in clinical research, accepted for publication.<br><br>
-</li>
- 
-<li>A paper about AI governance in science, under review.<br><br>
+<li>A paper about justification and AI in medicine (with A. Blasimme and S. Kahn), in preparation.<br><br>
 </li>
 
-<li>A paper about the epistemic foundations of human-LLM interactions, in preparation.<br><br>
+<li>A paper about the epistemology of human-AI interactions, in preparation.<br><br>
 </li>
 </ul>
 
