@@ -76,6 +76,10 @@ Reinhardt, K. (eds.): <i>Handbuch Philosophie der Digitalit&auml;t</i>. Heidelbe
 
 <ul>
 <li>
+<b>Argumente und ihre Gr&uuml;nde: K&uuml;nstliche Intelligenz in der Philosophie</b>, <i>Akademie im Dialog - Forschung und Gesellschaft</i>, 2026. (Ranked among the best 10 out of 170 submissions in the Austrian Academy of Sciences’ 2026 essay competition)<br><a href= "https://www.oeaw.ac.at/fileadmin/NEWS/2026/pdf/OEAW26_AiD_FuG_15-WEB.pdf#page=47" target= "_blank">[journal]</a><br><br>
+</li>
+ 
+<li>
 <b>Preventing Ethical Asymmetries: AI-Driven Decision-Aids for Prospective Participants in Clinical Research</b> (with Lukas J. Meier, Robert Ranisch, and Sabine Salloch), <i>The American Journal of Bioethics</i>, 2026.<br><a href= "https://doi.org/10.1080/15265161.2026.2690930" target= "_blank">[journal]</a><br><br>
 </li>
 </ul>
